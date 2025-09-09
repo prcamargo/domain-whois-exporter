@@ -1,0 +1,35 @@
+modules:
+  default:
+    prober: whois
+    timeout: 10s
+    whois:
+      server: whois.iana.org
+      domains:
+        - google.com
+        - github.com
+        - stackoverflow.com
+        - kubernetes.io
+        - prometheus.io
+        - docker.com
+        - redis.io
+        - nginx.org
+        - apache.org
+        - mozilla.org
+
+  custom:
+    prober: whois
+    timeout: 15s
+    whois:
+      server: whois.verisign-grs.com
+      domains:
+        - example.com
+        - example.net
+
+  br_domains:
+    prober: whois
+    timeout: 10s
+    whois:
+      server: whois.registro.br
+      domains:
+        - example.com.br
+        - gov.br
